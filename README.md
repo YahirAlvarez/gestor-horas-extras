@@ -8,8 +8,10 @@ Para poder probar el proyecto, es necesario tener configurado el entorno con PHP
 
 Paso para activar el backend:
 > composer require laravel/sanctum
+------------------------------------
 > php artisan server
 
 Paso para activar el frontend:
 > npm install vuetify@latest --force
+------------------------------------
 > npm run dev
